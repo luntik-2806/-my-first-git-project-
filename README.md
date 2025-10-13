@@ -1,1 +1,1 @@
-# -my-first-git-project-"Обновил README"
+Мой замечательный Git-проект
